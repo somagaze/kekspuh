@@ -2,7 +2,8 @@
 
 Personal project to learn Python. Motivation was from another spotify user who created playlists based on KEXP 90.3 FM
 airplay and daily programming. Unfortunately, the playlists became unavailable in October 2026, so I figured it was
-time I learn how to do it.
+time I learn how to do it. You can find the playlists
+here: https://open.spotify.com/user/vxl4zkt4mqgaokfotdvhso0m3/playlists
 
 ### Overview
 
@@ -46,10 +47,12 @@ streaming website to display real-time plays and trivia.
       albums, and artists with spotify URIs; and updates one or more playlists based on a few simple rules:
         - Eva Walker's Early Show
         - John Richards' Morning Show
+        - Cheryl Waters' Midday Show
         - Larry Mizell, Jr.'s Afternoon Show
         - Evie Stokes' Drive Time
-        - Troy Nelson's guest DJ sets
-    - Last will be tucking the app away on a local server with a polling daemon keeping everything updated.
+        - Troy Nelson's fill-in DJ sets
+    - ~~Last will be tucking the app away on a local server with a polling daemon keeping everything updated.~~
+    - Project is running on a local server.
       <br><br>
 - **Database**:
     - The schema includes unique indexes to ensure data deduplication and satisfactory performance.
@@ -69,17 +72,18 @@ streaming website to display real-time plays and trivia.
       <br><br>
 - **API Integration**:
     - The project integrates with the spotify api to handle user authentication and playlist manipulation using their
-      "authentication flow". Pretty cool learn what happens when I—as a user of others software—get redirected from apps
-      to providers to login and authorization access to my various accounts. Functions like `get_valid_access_token`
+      "authentication flow." Pretty cool learn what happens when I—as a user of other's software—get redirected from
+      apps
+      to providers to login and authorize access to my various accounts. Functions like `get_valid_access_token`
       manage tokens for secure access using local environment variables.
     - My partner humored me when I ran across the house and told her, "I logged myself in to my own app!"
 
 ### REAL Current Status
 
-- **No Idea if This Works**... in the long-term. After proof-of-concept, I refactored the "plays" endpoint ingestion and
-  added the other endpoints; split modules into distinct functions, and pulled my hair out (what's left of it) figuring
-  out the database (I needed to make mermaid flowcharts to understand it).
-- **Small Idea that It May be Working**... in the short-term.
+- **No Idea if This ~~Works~~ Will Continue Working**... in the long-term. After proof-of-concept, I refactored the
+  "plays" endpoint ingestion and added the other endpoints; split modules into distinct functions, and pulled my hair
+  out (what's left of it) figuring out the database (I needed to make mermaid flowcharts to understand it).
+- ~~**Small Idea that It May be Working**... in the short-term.~~
 
 ### UNREAL Current Status
 
@@ -131,7 +135,7 @@ name from back in the day.
 ---
 
 <div style="text-align: center;">
-  <img src="assets/mayonaise.jpg" alt="Smashing Pumpkins - Mayonaise" width="400">
+  <img src="assets/mayonaise.jpg" alt="Smashing Pumpkins - Mayonaise" width="600">
 
 The Smashing Pumpkins — <i>Mayonaise</i>, Siamese Dream (1993)
 </div>
@@ -139,7 +143,7 @@ The Smashing Pumpkins — <i>Mayonaise</i>, Siamese Dream (1993)
 ---
 
 <div style="text-align: center;">
-  <img src="assets/wookey-hole.jpg" alt="Wookey Hole" width="400">
+  <img src="assets/wookey-hole.jpg" alt="Wookey Hole" width="600">
 
 Wookey Hole (late-90s)
 </div>
