@@ -89,7 +89,7 @@ PLAYLIST_RULES: tuple[PlaylistRule, ...] = (
     ),
 )
 
-MASTER_PLAYLIST_ID = "5N1q6gppmeMZxb7zhuiYhK"
+MASTER_PLAYLIST_ID = "5URGRQviFVnhoVqg2ZHYIB"
 
 
 def get_master_playlist_max_tracks(
