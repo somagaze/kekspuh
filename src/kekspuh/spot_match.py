@@ -87,6 +87,12 @@ PLAYLIST_RULES: tuple[PlaylistRule, ...] = (
         max_tracks=200,
         host_name="Troy Nelson",
     ),
+    PlaylistRule(
+        name="Kevin Cole",
+        playlist_id="1Pfef8NwgfMweHV9HtmIBI",
+        max_tracks=200,
+        host_name="Kevin Cole",
+    ),
 )
 
 MASTER_PLAYLIST_ID = "5URGRQviFVnhoVqg2ZHYIB"
